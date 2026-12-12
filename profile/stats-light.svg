@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">zh667&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 342, Total Commits  (last year) : 1500, Total PRs: 168, Total Issues: 48, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 342, Total Commits  (last year) : 1530, Total PRs: 168, Total Issues: 48, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 45.02592745523101;
+        stroke-dashoffset: 44.973690394717984;
       }
     }
   
